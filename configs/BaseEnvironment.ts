@@ -7,7 +7,7 @@ export type Environment = "development" | "production" | "test";
 export class BaseEnvironment {
   defaultEnvironmentValues = {
     HOST_URL: "http://localhost:3000",
-    GOOGLE_GEMENI_API_KEY: "my-api-key",
+    GOOGLE_GEMINI_API_KEY: "my-api-key",
     DRIZZLE_DATABASE_URL:
       "postgresql://myuser:mypassword@mydbhost.com/mydatabase",
     FIREBASE_API_KEY: "my-firebase-api-key",
@@ -31,10 +31,10 @@ export class BaseEnvironment {
     );
   }
 
-  get GOOGLE_GEMENI_API_KEY(): string {
+  get GOOGLE_GEMINI_API_KEY(): string {
     return (
       process.env.NEXT_PUBLIC_GOOGLE_GEMINI_API_KEY! ||
-      this.defaultEnvironmentValues.GOOGLE_GEMENI_API_KEY
+      this.defaultEnvironmentValues.GOOGLE_GEMINI_API_KEY
     );
   }
 

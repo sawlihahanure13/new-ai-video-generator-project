@@ -6,13 +6,14 @@ import {
 import { BaseEnvironment } from "./BaseEnvironment";
 
 const env = new BaseEnvironment();
-export const MODEL = "gemini-1.5-flash";
+export const MODEL = "gemini-3-flash-preview";
 
-const genAI = new GoogleGenerativeAI(env.GOOGLE_GEMENI_API_KEY);
+const genAI = new GoogleGenerativeAI(env.GOOGLE_GEMINI_API_KEY);
 
 const model = genAI.getGenerativeModel({
   model: MODEL,
 });
+
 
 const generationConfig = {
   temperature: 1,
