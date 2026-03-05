@@ -24,23 +24,18 @@ and generate educational courses using artificial intelligence. By simply enteri
 
 ## Installation
 
-1. Clone the repository:
 
-   ```bash
-   git clone https://github.com/bhataasim1/ai-content-generator.git
-   ```
-
-2. Navigate to the project directory:
+1. Navigate to the project directory:
 
    ```bash
    cd ai-content-generator
    ```
 
-3. Install dependencies:
+2. Install dependencies:
    ```bash
    pnpm install
    ```
-4. Set up the environment variables:
+3. Set up the environment variables:
    Create a `.env` file in the root directory and add the following values:
    ```bash
     NEXT_PUBLIC_HOST_URL="http://localhost:3000"
@@ -59,10 +54,10 @@ and generate educational courses using artificial intelligence. By simply enteri
     NEXT_PUBLIC_FIREBASE_MEASUREMENT_ID="your-measurement-id"
     NEXT_PUBLIC_YOUTUBE_API_KEY="your-youtube-api-key"
    ```
-5. Run the development server:
+4. Run the development server:
    `bash
    npm run dev
-6. Visit`http://localhost:3000` to view the application.
+5. Visit`http://localhost:3000` to view the application.
 
 ## Open to Contributions
 
